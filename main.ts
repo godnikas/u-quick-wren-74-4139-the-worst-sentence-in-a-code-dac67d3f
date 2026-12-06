@@ -1,6 +1,8 @@
 // Entry for "The Worst Sentence in a Code Review" — the single most
 // painful sentence you could hear in a code review, said as the line
 // itself. Writes exactly one line to /output/entry.txt.
+// Coordinator revision: the sting is the last clause — the tests are the
+// only ones who actually read the code, including the author.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
